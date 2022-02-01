@@ -1,5 +1,21 @@
 Welcome to the chippr-beyco-newspage wiki!
+
+Bij de wiki documunteer ik mijn persoonlijke doel met dit project.
+Dit was dus : Clean Code. 
+
+## Clean Code 
+
+•Is goed leesbaar
+•Oplossingen zijn elegant•Gemaakt met duidelijke intentie•Gemakkelijk uitbreidbaarvoor anderen
+•Goed verzorgd•Uitvoerig getest
+Code consistency ( ipv een beautifier gewoon gelijk handmatig te doen) indenting van code code op een lijn
+
+
+Om samen te vatten: 
+
+Reducing HTML markup(opmaak).
 code  afspraken  code guide link bron 
+
 
 code consistency ( ipv een beautifier gewoon gelijk handmatig te doen)
 indenting van code
